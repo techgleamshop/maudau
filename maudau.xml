@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-12-06 21:23">
+<yml_catalog date="2026-12-06 23:23">
   <shop>
     <categories>
       <category id="1082" portal_id="1839">Клавіатури</category>
@@ -13,6 +13,44 @@
       <category id="1093" portal_id="2675">Кейкапи</category>
     </categories>
     <offers>
+      <offer id="516" available="true">
+        <availability_status>available</availability_status>
+        <name_ua>Ігрова механічна бездротова клавіатура AJAZZ AK820 Pro / Три режими підключення / Gift Switch / Grey</name_ua>
+        <name_ru>Игровая механическая беспроводная клавиатура AJAZZ AK820 Pro / Три режима подключения / Gift Switch / Grey</name_ru>
+        <description_ua><p><strong>Механічна клавіатура Ajazz AK820 Pro</strong></p>    <p>Ajazz AK820 Pro — клавіатура з TFT-дисплеєм, трьома режимами підключення та продуманим дизайном для комфортної роботи і гри.</p>    <p><strong>Основні характеристики:</strong></p>    <ul>   <li>Екран: 0.85” TFT — заряд, час, тип з'єднання, RGB  </li>   <li>Підключення: USB-C / Bluetooth 5.1 / 2.4GHz Wireless  </li>   <li>Акумулятор: 4000 mAh  </li>   <li>Кейкапи: PBT, OEM профіль  </li>   <li>Монтаж: Gasket + Flex-cut  </li>   <li>RGB-підсвічування: 1.6 млн кольорів  </li>   <li>Хотсвап: підтримка зміни перемикачів  </li>   <li>Платформа: Mac / Window</li>  </ul>    <p><strong>Особливості:</strong></p>    <ul>   <li>Швидке перемикання між режимами  </li>   <li>Налаштування RGB та функцій прямо з дисплея  </li>   <li>Плавний набір без вібрацій  </li>   <li>Plate-mounted стабілізатори  </li>   <li>Енкодер для керування звуком</li>  </ul></description_ua>
+        <description_ru><p><strong>Механическая клавиатура Ajazz AK820 Pro</strong></p>    <p>Ajazz AK820 Pro — клавиатура с TFT-дисплеем, тремя режимами подключения и продуманным дизайном для комфортной работы и игры.</p>    <p><strong>Основные характеристики:</strong></p>    <ul>   <li>Экран: 0,85” TFT — заряд, время, тип соединения, RGB  </li>   <li>Подключение: USB-C / Bluetooth 5.1 / 2,4 ГГц Wireless  </li>   <li>Аккумулятор: 4000 мАч  </li>   <li>Кейкапы: PBT, OEM профиль  </li>   <li>Монтаж: Gasket + Flex-cut  </li>   <li>RGB-подсветка: 1,6 млн цветов  </li>   <li>Хотсвап: поддержка смены переключателей  </li>   <li>Платформа: Mac / Window</li>  </ul>    <p><strong>Особенности:</strong></p>    <ul>   <li>Быстрое переключение между режимами  </li>   <li>Настройка RGB и функций прямо с дисплея  </li>   <li>Плавный набор без вибраций  </li>   <li>Plate-mounted стабилизаторы  </li>   <li>Энкодер для управления звуком</li>  </ul></description_ru>
+        <price>2599</price>
+        <old_price>3199</old_price>
+        <categoryId>1082</categoryId>
+        <vendor>Ajazz</vendor>
+        <picture>https://techgleam.com.ua/content/images/17/92189704769828_%2Bd523971fdd.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/34850046643959_%2Bd52dbdd3df.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/59711399557306_%2B095034f2f3.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/37910971797102_%2B768ad3a42e.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/12119937203114_%2B6f36c7d963.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/60905091298950_%2B45d931b946.jpg</picture>
+        <param name="Гарантія">1 місяць</param>
+        <param name="Колір">Сірий</param>
+        <param name="Конструкція клавіш">Механічна</param>
+        <param name="Підключення">Комбіноване</param>
+        <param name="Інтерфейс підключення">Bluetooth</param>
+        <param name="Інтерфейс підключення">Радіоінтерфейс</param>
+        <param name="Інтерфейс підключення">USB</param>
+        <param name="Розкладка">Eng</param>
+        <param name="Форм-фактор">Компактні</param>
+        <param name="Колір підсвічування">RGB</param>
+        <param name="Підсвічування клавіш">Є</param>
+        <param name="Матеріал корпусу">Пластик</param>
+        <param name="Живлення">Акумулятор</param>
+        <param name="Сумісність з ОС">Windows</param>
+        <param name="Сумісність з ОС">Mac OS</param>
+        <param name="Сумісність з ОС">Linux</param>
+        <param name="Стан">Новий</param>
+        <param name="Комплектація">Клавіатура</param>
+        <param name="Призначення">Для ПК</param>
+        <param name="Вид">Ігрові</param>
+        <country>Китай</country>
+      </offer>
       <offer id="522" available="true">
         <availability_status>available</availability_status>
         <name_ua>Ігрова бездротова механічна клавіатура ATTACK SHARK X85 / Три режими підключення / White Jade Switch / Pink</name_ua>
@@ -49,6 +87,42 @@
         <param name="Сумісність з ОС">Windows</param>
         <param name="Сумісність з ОС">Mac OS</param>
         <param name="Сумісність з ОС">Linux</param>
+        <param name="Стан">Новий</param>
+        <param name="Комплектація">Клавіатура</param>
+        <param name="Призначення">Для ПК</param>
+        <param name="Вид">Ігрові</param>
+        <country>Китай</country>
+      </offer>
+      <offer id="527" available="true">
+        <availability_status>available</availability_status>
+        <name_ua>Ігрова механічна клавіатура Ajazz Ak820 / Дротове підключення / Sea Salt Switch / White Purple</name_ua>
+        <name_ru>Игровая механическая клавиатура Ajazz Ak820 / Проводное подключение / Sea Salt Switch / White Purple</name_ru>
+        <description_ua><p><strong>Ajazz AK820 — механічна клавіатура 75% для роботи та ігор! </strong></p>    <p>Ергономіка, стиль і функціональність — усе в одному корпусі. Hot-swap, колесо керування, тиха робота й підсвітка роблять цю клаву топом для щоденного використання!</p>    <p><strong>Основні характеристики:  </strong></p>    <ul>   <li>Форм-фактор: 75% (82 клавіші)  </li>   <li>Перемикачі: механічні, з можливістю гарячої заміни (hot-swap)  </li>   <li>Керування: колесо прокрутки для гучності та медіа  </li>   <li>Кейкапи: PBT — зносостійкі та вологозахищені  </li>   <li>Конструкція: звукоізоляційна для тихого набору  </li>   <li>Сумісність: Windows / macOS  </li>   <li>Програмне забезпечення: підтримка макросів, профілів</li>  </ul></description_ua>
+        <description_ru><p><strong>Ajazz AK820 — механическая клавиатура 75% для работы и игр! </strong></p>    <p>Эргономика, стиль и функциональность — все в одном корпусе. Hot-swap, колесо управления, тихая работа и подсветка делают эту клавиатуру топом для ежедневного использования!</p>    <p><strong>Основные характеристики:</strong></p>    <ul>   <li>Форм-фактор: 75% (82 клавиши)</li>   <li>Переключатели: механические, с возможностью горячей замены (hot-swap)</li>   <li>Управление: колесо прокрутки для громкости и медиа</li>   <li>Кейкапы: PBT — износостойкие и влагозащищенные</li>   <li>Конструкция: звукоизоляционная для тихого набора</li>   <li>Совместимость: Windows / macOS</li>   <li>Программное обеспечение: поддержка макросов, профилей</li>  </ul>    <p> </p></description_ru>
+        <price>1999</price>
+        <old_price>2099</old_price>
+        <categoryId>1082</categoryId>
+        <vendor>Ajazz</vendor>
+        <picture>https://techgleam.com.ua/content/images/28/30577212251939_%2B06538addbc.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/89176738073000_%2B2ac9a4335f.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/60628215422941_%2B61494145a9.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/57106048059354_%2Bd2d1239a30.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/30457691057776_%2Bfa742c2d7c.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/51354645907447_%2Bc253a40b09.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/47800439485715_%2Bea07336c17.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/15518705060379_%2Be8e79d5477.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/28/48490368325279_%2B5982705a24.jpg</picture>
+        <param name="Гарантія">3 місяці</param>
+        <param name="Колір">Фіолетовий</param>
+        <param name="Конструкція клавіш">Механічна</param>
+        <param name="Підключення">Дротове</param>
+        <param name="Інтерфейс підключення">USB Type-C</param>
+        <param name="Розкладка">Eng</param>
+        <param name="Форм-фактор">Компактні</param>
+        <param name="Сумісність з ОС">Windows</param>
+        <param name="Сумісність з ОС">Mac OS</param>
+        <param name="Сумісність з ОС">Linux</param>
+        <param name="Колір">Бузковий</param>
         <param name="Стан">Новий</param>
         <param name="Комплектація">Клавіатура</param>
         <param name="Призначення">Для ПК</param>
@@ -474,36 +548,6 @@
         <param name="Комплектація">Клавіатура</param>
         <param name="Призначення">Для ПК</param>
         <param name="Вид">Ігрові</param>
-        <country>Китай</country>
-      </offer>
-      <offer id="766" available="true">
-        <availability_status>available</availability_status>
-        <name_ua>Ігрова бездротова миша ATTACK SHARK X3PRO / 8K / 59 г / Сенсор PAW3395 / Три режими підключення / White</name_ua>
-        <name_ru>Игровая беспроводная мышь ATTACK SHARK X3PRO / 8K / 59 г / Сенсор PAW3395 / Три режима подключения / White</name_ru>
-        <description_ua><p data-end="1947" data-start="1614"><strong data-end="1636" data-start="1614">ATTACK SHARK X3PRO</strong> — це суперлегка (<strong data-end="1662" data-start="1654">59 г</strong>) та швидка трирежимна миша для тих, хто вимагає максимуму від прицілювання. Топовий сенсор <strong data-end="1772" data-start="1754">PixArt PAW3395</strong> забезпечує ідеальне відстеження без акселерації, а контролер <strong data-end="1844" data-start="1834">BK3633</strong> дозволяє досягати <strong data-end="1880" data-start="1863">8K опитування</strong> у режимі <strong data-end="1901" data-start="1890">2.4 ГГц</strong> і до <strong data-end="1913" data-start="1907">4K</strong> по дроту (за заявою виробника).</p>    <p data-end="2297" data-start="1949">6 профілів <strong data-end="1977" data-start="1960">DPI до 26 000</strong>, ресурс свічів <strong data-end="2013" data-start="1993">80 млн натискань</strong>, точний <strong data-end="2037" data-start="2022">TTC-енкодер</strong> колеса та продумана ергономіка дають комфорт під час тривалих сесій. Режим «<strong data-end="2129" data-start="2114">Smart Sleep</strong>» економить заряд — до <strong data-end="2165" data-start="2152">200 годин</strong> автономної роботи без підзарядки. Повноцінна підтримка фірмового ПЗ для налаштування DPI, частоти опитування, макросів і підсвітки.<br />  <strong>Основні характеристики:</strong></p>    <ul>   <li data-end="2388" data-start="2330"><strong data-end="2349" data-start="2330">59 г Superlight</strong> — мінімальна вага для швидких фліків</li>   <li data-end="2465" data-start="2391"><strong data-end="2409" data-start="2391">PixArt PAW3395</strong> — флагманський сенсор без згладжування та акселерації</li>   <li data-end="2538" data-start="2468"><strong data-end="2494" data-start="2468">Три режими підключення</strong>: USB-C дротовий / <strong data-end="2524" data-start="2513">2.4 ГГц</strong> / Bluetooth</li>   <li data-end="2625" data-start="2541"><strong data-end="2556" data-start="2541">Опитування:</strong> до <strong data-end="2566" data-start="2560">8K</strong> у 2.4 ГГц та до <strong data-end="2589" data-start="2583">4K</strong> по дроту (як заявлено виробником)</li>   <li data-end="2687" data-start="2628"><strong data-end="2644" data-start="2628">6 кроків DPI</strong> до <strong data-end="2658" data-start="2648">26 000</strong> — швидке перемикання у грі</li>   <li data-end="2754" data-start="2690"><strong data-end="2704" data-start="2690">BK3633 MCU</strong>, <strong data-end="2721" data-start="2706">TTC-енкодер</strong> скрола — точність і надійність</li>   <li data-end="2805" data-start="2757"><strong data-end="2774" data-start="2757">80 млн кліків</strong> — довговічні мікроперемикачі</li>   <li data-end="2865" data-start="2808">До <strong data-end="2822" data-start="2811">200 год</strong> автономної роботи, режим <strong data-end="2863" data-start="2848">Smart Sleep</strong></li>   <li data-end="2929" data-start="2868"><strong data-end="2891" data-start="2868">Ергономічний дизайн</strong>, широке застосування (SOLO/TEAM/офіс)</li>   <li data-end="3562" data-start="3512"><strong data-end="3527" data-start="3512">Сумісність:</strong> Windows / macOS / (частково) Linux</li>  </ul></description_ua>
-        <description_ru><p><strong>ATTACK SHARK X3PRO —</strong> суперлегкая (59 г) и быстрая трехрежимная мышь для тех, кто требует максимума от прицеливания. Топовый сенсор PixArt PAW3395 обеспечивает идеальное отслеживание без акселерации, а контроллер BK3633 позволяет достигать 8K опроса в режиме 2.4 ГГц и до 4K по проводу (по заявлению производителя).</p>    <p>6 профилей DPI до 26 000, ресурс свечей 80 млн нажатий, точный TTC-энкодер колеса и продуманная эргономика дают комфорт во время длительных сессий. Режим Smart Sleep экономит заряд — до 200 часов автономной работы без подзарядки. Полноценная поддержка фирменного ПО для настройки DPI, частоты опроса, макросов и подсветки.<br />  <strong>Основные характеристики:</strong></p>    <ul>   <li>59 г Superlight — минимальный вес для быстрых фликов</li>   <li>PixArt PAW3395 — флагманский сенсор без сглаживания и акселерации</li>   <li>Три режима подключения: USB-C проводной / 2.4 ГГц / Bluetooth</li>   <li>Опрос: до 8K в 2.4 ГГц и до 4K по проводу (как заявлено производителем)</li>   <li>6 шагов DPI до 26 000 – быстрое переключение в игре</li>   <li>BK3633 MCU, TTC-энкодер скрола — точность и надежность</li>   <li>80 млн кликов - долговечные микропереключатели</li>   <li>До 200 ч автономной работы, режим Smart Sleep</li>   <li>Эргономичный дизайн, широкое применение (SOLO/TEAM/офис)</li>   <li>Совместимость: Windows / macOS / (частично) Linux</li>  </ul></description_ru>
-        <price>2299</price>
-        <categoryId>1084</categoryId>
-        <vendor>Attack Shark</vendor>
-        <picture>https://techgleam.com.ua/content/images/17/24689733388113_%2B4c6482369d.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/27451138045437_%2B0a6e6da059.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/70072902473641_%2B1f9696d31a.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/96719483849460_%2Ba79c0c95aa.jpg</picture>
-        <param name="Гарантія">3 місяці</param>
-        <param name="Колір">Білий</param>
-        <param name="Підключення">Комбіноване</param>
-        <param name="Сумісність з ОС">Microsoft Windows</param>
-        <param name="Сумісність з ОС">Mac OS</param>
-        <param name="Сумісність з ОС">Linux</param>
-        <param name="Вага">59 г</param>
-        <param name="Кількість кнопок миші">6</param>
-        <param name="Тип датчика">Оптичний</param>
-        <param name="Інтерфейс підключення">Bluetooth</param>
-        <param name="Інтерфейс підключення">Радіоінтерфейс</param>
-        <param name="Інтерфейс підключення">USB</param>
-        <param name="Роздільна здатність сенсора">Понад 20000 dpi</param>
-        <param name="Стан">Новий</param>
-        <param name="Тип">Ігрові (геймерські)</param>
         <country>Китай</country>
       </offer>
       <offer id="1004" available="true">
@@ -2578,44 +2622,6 @@
         <param name="Вид">Ігрові</param>
         <country>Китай</country>
       </offer>
-      <offer id="2172" available="true">
-        <availability_status>available</availability_status>
-        <name_ua>Ігрова механічна клавіатура AULA F75 / Eng+Ukr / Три режими підключення / Leobog Axis Reaper Switch / Pink</name_ua>
-        <name_ru>Игровая механическая клавиатура AULA F75 / Eng+Ukr / Три режима подключения / Leobog Axis Reaper Switch / Pink</name_ru>
-        <description_ua><p><strong>Механічна клавіатура AULA F75 </strong></p>    <p>AULA F75 — це універсальна клавіатура для роботи, навчання та ігор, що поєднує компактність, ергономіку та сучасні функції.</p>    <p><strong>Основні характеристики:</strong></p>    <ul>   <li>Тип: Механічна клавіатура, 75% форм-фактор </li>   <li>Розкладка: англійська / українська</li>   <li>Підключення: Bluetooth 5.0 / 2.4 ГГц / USB Type-C  </li>   <li>Сумісність: Windows, Mac, iOS, Android, PS, Xbox  </li>   <li>5-шарова система шумопоглинання для комфортного набору тексту  </li>   <li>Мультимедійне колесо для зручного керування гучністю та підсвіткою</li>   <li>Акумулятор: 4000 мА·год, забезпечує тривалий час автономної роботи.</li>  </ul>    <p><strong>RGB-підсвітка:</strong><br />  • 15 режимів  <br />  • 16.8 млн кольорів  <br />  • Музичний режим реагує на ритм відтворюваної музики</p>    <p><strong>Комплектація:</strong></p>    <ul>   <li>Клавіатура AULA F75  </li>   <li>Кабель USB Type-C  </li>   <li>USB-адаптер 2.4 ГГц  </li>   <li>Захисна накладка від пилу  </li>   <li>4 запасні перемикачі  </li>   <li>Пуллер  </li>   <li>Інструкція користувача</li>  </ul></description_ua>
-        <description_ru><p><strong>Механическая клавиатура AULA F75</strong></p>    <p>AULA F75 – это универсальная клавиатура для работы, обучения и игр, сочетающая компактность, эргономику и современные функции.</p>    <p><strong>Основные характеристики:</strong></p>    <ul>   <li>Тип: Механическая клавиатура, 75% форм-фактор</li>   <li>Раскладка: английская / русская</li>   <li>Подключение: Bluetooth 5.0/2.4 ГГц/USB Type-C</li>   <li>Совместимость: Windows, Mac, iOS, Android, PS, Xbox</li>   <li>5-слойная система шумопоглощения для комфортного набора текста</li>   <li>Мультимедийное колесо для удобного управления громкостью и подсветкой</li>   <li>Аккумулятор: 4000 мАч, обеспечивает длительное время автономной работы.</li>  </ul>    <p><strong>RGB-подсветка:</strong><br />  • 15 режимов<br />  • 16.8 млн цветов<br />  • Музыкальный режим реагирует на ритм воспроизводимой музыки.</p>    <p><strong>Комплектация:</strong></p>    <ul>   <li>Клавиатура AULA F75</li>   <li>Кабель USB Type-C</li>   <li>USB-адаптер 2.4 ГГц</li>   <li>Защитная накладка от пыли</li>   <li>4 запасные переключатели</li>   <li>Пуллер</li>   <li>Руководство пользователя</li>  </ul></description_ru>
-        <price>2799</price>
-        <old_price>3499</old_price>
-        <categoryId>1082</categoryId>
-        <vendor>Aula</vendor>
-        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-65280762478974_%2B11039271c0.png</picture>
-        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-68741739988109_%2B980a826c10.png</picture>
-        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-11346130086324_%2B7732cf919c.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-34090198558950_%2Bc2740a50d9.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-96119212646642_%2B031f544bdd.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-45986130834298_%2B4914cee1fa.jpg</picture>
-        <param name="Гарантія">3 місяці</param>
-        <param name="Колір">Рожевий</param>
-        <param name="Конструкція клавіш">Механічна</param>
-        <param name="Підключення">Комбіноване</param>
-        <param name="Інтерфейс підключення">Bluetooth</param>
-        <param name="Інтерфейс підключення">Радіоінтерфейс</param>
-        <param name="Інтерфейс підключення">USB</param>
-        <param name="Розкладка">Eng / Ukr</param>
-        <param name="Форм-фактор">Компактні</param>
-        <param name="Колір підсвічування">RGB</param>
-        <param name="Підсвічування клавіш">Є</param>
-        <param name="Матеріал корпусу">Пластик</param>
-        <param name="Живлення">Акумулятор</param>
-        <param name="Сумісність з ОС">Windows</param>
-        <param name="Сумісність з ОС">Mac OS</param>
-        <param name="Сумісність з ОС">Linux</param>
-        <param name="Стан">Новий</param>
-        <param name="Комплектація">Клавіатура</param>
-        <param name="Призначення">Для ПК</param>
-        <param name="Вид">Ігрові</param>
-        <country>Китай</country>
-      </offer>
       <offer id="2173" available="true">
         <availability_status>available</availability_status>
         <name_ua>Ігрова механічна клавіатура AULA F75 / Eng+Ukr / Три режими підключення / Leobog Axis Reaper Switch / Green</name_ua>
@@ -2986,44 +2992,6 @@
         <param name="Вид">Ігрові</param>
         <country>Китай</country>
       </offer>
-      <offer id="516" available="false">
-        <availability_status>temporarily_unavailable</availability_status>
-        <name_ua>Ігрова механічна бездротова клавіатура AJAZZ AK820 Pro / Три режими підключення / Gift Switch / Grey</name_ua>
-        <name_ru>Игровая механическая беспроводная клавиатура AJAZZ AK820 Pro / Три режима подключения / Gift Switch / Grey</name_ru>
-        <description_ua><p><strong>Механічна клавіатура Ajazz AK820 Pro</strong></p>    <p>Ajazz AK820 Pro — клавіатура з TFT-дисплеєм, трьома режимами підключення та продуманим дизайном для комфортної роботи і гри.</p>    <p><strong>Основні характеристики:</strong></p>    <ul>   <li>Екран: 0.85” TFT — заряд, час, тип з'єднання, RGB  </li>   <li>Підключення: USB-C / Bluetooth 5.1 / 2.4GHz Wireless  </li>   <li>Акумулятор: 4000 mAh  </li>   <li>Кейкапи: PBT, OEM профіль  </li>   <li>Монтаж: Gasket + Flex-cut  </li>   <li>RGB-підсвічування: 1.6 млн кольорів  </li>   <li>Хотсвап: підтримка зміни перемикачів  </li>   <li>Платформа: Mac / Window</li>  </ul>    <p><strong>Особливості:</strong></p>    <ul>   <li>Швидке перемикання між режимами  </li>   <li>Налаштування RGB та функцій прямо з дисплея  </li>   <li>Плавний набір без вібрацій  </li>   <li>Plate-mounted стабілізатори  </li>   <li>Енкодер для керування звуком</li>  </ul></description_ua>
-        <description_ru><p><strong>Механическая клавиатура Ajazz AK820 Pro</strong></p>    <p>Ajazz AK820 Pro — клавиатура с TFT-дисплеем, тремя режимами подключения и продуманным дизайном для комфортной работы и игры.</p>    <p><strong>Основные характеристики:</strong></p>    <ul>   <li>Экран: 0,85” TFT — заряд, время, тип соединения, RGB  </li>   <li>Подключение: USB-C / Bluetooth 5.1 / 2,4 ГГц Wireless  </li>   <li>Аккумулятор: 4000 мАч  </li>   <li>Кейкапы: PBT, OEM профиль  </li>   <li>Монтаж: Gasket + Flex-cut  </li>   <li>RGB-подсветка: 1,6 млн цветов  </li>   <li>Хотсвап: поддержка смены переключателей  </li>   <li>Платформа: Mac / Window</li>  </ul>    <p><strong>Особенности:</strong></p>    <ul>   <li>Быстрое переключение между режимами  </li>   <li>Настройка RGB и функций прямо с дисплея  </li>   <li>Плавный набор без вибраций  </li>   <li>Plate-mounted стабилизаторы  </li>   <li>Энкодер для управления звуком</li>  </ul></description_ru>
-        <price>2599</price>
-        <old_price>3199</old_price>
-        <categoryId>1082</categoryId>
-        <vendor>Ajazz</vendor>
-        <picture>https://techgleam.com.ua/content/images/17/92189704769828_%2Bd523971fdd.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/34850046643959_%2Bd52dbdd3df.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/59711399557306_%2B095034f2f3.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/37910971797102_%2B768ad3a42e.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/12119937203114_%2B6f36c7d963.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/17/60905091298950_%2B45d931b946.jpg</picture>
-        <param name="Гарантія">1 місяць</param>
-        <param name="Колір">Сірий</param>
-        <param name="Конструкція клавіш">Механічна</param>
-        <param name="Підключення">Комбіноване</param>
-        <param name="Інтерфейс підключення">Bluetooth</param>
-        <param name="Інтерфейс підключення">Радіоінтерфейс</param>
-        <param name="Інтерфейс підключення">USB</param>
-        <param name="Розкладка">Eng</param>
-        <param name="Форм-фактор">Компактні</param>
-        <param name="Колір підсвічування">RGB</param>
-        <param name="Підсвічування клавіш">Є</param>
-        <param name="Матеріал корпусу">Пластик</param>
-        <param name="Живлення">Акумулятор</param>
-        <param name="Сумісність з ОС">Windows</param>
-        <param name="Сумісність з ОС">Mac OS</param>
-        <param name="Сумісність з ОС">Linux</param>
-        <param name="Стан">Новий</param>
-        <param name="Комплектація">Клавіатура</param>
-        <param name="Призначення">Для ПК</param>
-        <param name="Вид">Ігрові</param>
-        <country>Китай</country>
-      </offer>
       <offer id="517" available="false">
         <availability_status>temporarily_unavailable</availability_status>
         <name_ua>Ігрова магнітна клавіатура Attack Shark X68 / Дротове підключення / Magnetic Switch / Black Lines</name_ua>
@@ -3344,42 +3312,6 @@
         <param name="Сумісність з ОС">Windows</param>
         <param name="Сумісність з ОС">Mac OS</param>
         <param name="Сумісність з ОС">Linux</param>
-        <param name="Стан">Новий</param>
-        <param name="Комплектація">Клавіатура</param>
-        <param name="Призначення">Для ПК</param>
-        <param name="Вид">Ігрові</param>
-        <country>Китай</country>
-      </offer>
-      <offer id="527" available="false">
-        <availability_status>temporarily_unavailable</availability_status>
-        <name_ua>Ігрова механічна клавіатура Ajazz Ak820 / Дротове підключення / Sea Salt Switch / White Purple</name_ua>
-        <name_ru>Игровая механическая клавиатура Ajazz Ak820 / Проводное подключение / Sea Salt Switch / White Purple</name_ru>
-        <description_ua><p><strong>Ajazz AK820 — механічна клавіатура 75% для роботи та ігор! </strong></p>    <p>Ергономіка, стиль і функціональність — усе в одному корпусі. Hot-swap, колесо керування, тиха робота й підсвітка роблять цю клаву топом для щоденного використання!</p>    <p><strong>Основні характеристики:  </strong></p>    <ul>   <li>Форм-фактор: 75% (82 клавіші)  </li>   <li>Перемикачі: механічні, з можливістю гарячої заміни (hot-swap)  </li>   <li>Керування: колесо прокрутки для гучності та медіа  </li>   <li>Кейкапи: PBT — зносостійкі та вологозахищені  </li>   <li>Конструкція: звукоізоляційна для тихого набору  </li>   <li>Сумісність: Windows / macOS  </li>   <li>Програмне забезпечення: підтримка макросів, профілів</li>  </ul></description_ua>
-        <description_ru><p><strong>Ajazz AK820 — механическая клавиатура 75% для работы и игр! </strong></p>    <p>Эргономика, стиль и функциональность — все в одном корпусе. Hot-swap, колесо управления, тихая работа и подсветка делают эту клавиатуру топом для ежедневного использования!</p>    <p><strong>Основные характеристики:</strong></p>    <ul>   <li>Форм-фактор: 75% (82 клавиши)</li>   <li>Переключатели: механические, с возможностью горячей замены (hot-swap)</li>   <li>Управление: колесо прокрутки для громкости и медиа</li>   <li>Кейкапы: PBT — износостойкие и влагозащищенные</li>   <li>Конструкция: звукоизоляционная для тихого набора</li>   <li>Совместимость: Windows / macOS</li>   <li>Программное обеспечение: поддержка макросов, профилей</li>  </ul>    <p> </p></description_ru>
-        <price>1899</price>
-        <old_price>2099</old_price>
-        <categoryId>1082</categoryId>
-        <vendor>Ajazz</vendor>
-        <picture>https://techgleam.com.ua/content/images/28/30577212251939_%2B06538addbc.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/89176738073000_%2B2ac9a4335f.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/60628215422941_%2B61494145a9.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/57106048059354_%2Bd2d1239a30.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/30457691057776_%2Bfa742c2d7c.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/51354645907447_%2Bc253a40b09.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/47800439485715_%2Bea07336c17.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/15518705060379_%2Be8e79d5477.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/28/48490368325279_%2B5982705a24.jpg</picture>
-        <param name="Гарантія">3 місяці</param>
-        <param name="Колір">Фіолетовий</param>
-        <param name="Конструкція клавіш">Механічна</param>
-        <param name="Підключення">Дротове</param>
-        <param name="Інтерфейс підключення">USB Type-C</param>
-        <param name="Розкладка">Eng</param>
-        <param name="Форм-фактор">Компактні</param>
-        <param name="Сумісність з ОС">Windows</param>
-        <param name="Сумісність з ОС">Mac OS</param>
-        <param name="Сумісність з ОС">Linux</param>
-        <param name="Колір">Бузковий</param>
         <param name="Стан">Новий</param>
         <param name="Комплектація">Клавіатура</param>
         <param name="Призначення">Для ПК</param>
@@ -5505,6 +5437,36 @@
         <param name="Комплектація">Клавіатура</param>
         <param name="Призначення">Для ПК</param>
         <param name="Вид">Ігрові</param>
+        <country>Китай</country>
+      </offer>
+      <offer id="766" available="false">
+        <availability_status>temporarily_unavailable</availability_status>
+        <name_ua>Ігрова бездротова миша ATTACK SHARK X3PRO / 8K / 59 г / Сенсор PAW3395 / Три режими підключення / White</name_ua>
+        <name_ru>Игровая беспроводная мышь ATTACK SHARK X3PRO / 8K / 59 г / Сенсор PAW3395 / Три режима подключения / White</name_ru>
+        <description_ua><p data-end="1947" data-start="1614"><strong data-end="1636" data-start="1614">ATTACK SHARK X3PRO</strong> — це суперлегка (<strong data-end="1662" data-start="1654">59 г</strong>) та швидка трирежимна миша для тих, хто вимагає максимуму від прицілювання. Топовий сенсор <strong data-end="1772" data-start="1754">PixArt PAW3395</strong> забезпечує ідеальне відстеження без акселерації, а контролер <strong data-end="1844" data-start="1834">BK3633</strong> дозволяє досягати <strong data-end="1880" data-start="1863">8K опитування</strong> у режимі <strong data-end="1901" data-start="1890">2.4 ГГц</strong> і до <strong data-end="1913" data-start="1907">4K</strong> по дроту (за заявою виробника).</p>    <p data-end="2297" data-start="1949">6 профілів <strong data-end="1977" data-start="1960">DPI до 26 000</strong>, ресурс свічів <strong data-end="2013" data-start="1993">80 млн натискань</strong>, точний <strong data-end="2037" data-start="2022">TTC-енкодер</strong> колеса та продумана ергономіка дають комфорт під час тривалих сесій. Режим «<strong data-end="2129" data-start="2114">Smart Sleep</strong>» економить заряд — до <strong data-end="2165" data-start="2152">200 годин</strong> автономної роботи без підзарядки. Повноцінна підтримка фірмового ПЗ для налаштування DPI, частоти опитування, макросів і підсвітки.<br />  <strong>Основні характеристики:</strong></p>    <ul>   <li data-end="2388" data-start="2330"><strong data-end="2349" data-start="2330">59 г Superlight</strong> — мінімальна вага для швидких фліків</li>   <li data-end="2465" data-start="2391"><strong data-end="2409" data-start="2391">PixArt PAW3395</strong> — флагманський сенсор без згладжування та акселерації</li>   <li data-end="2538" data-start="2468"><strong data-end="2494" data-start="2468">Три режими підключення</strong>: USB-C дротовий / <strong data-end="2524" data-start="2513">2.4 ГГц</strong> / Bluetooth</li>   <li data-end="2625" data-start="2541"><strong data-end="2556" data-start="2541">Опитування:</strong> до <strong data-end="2566" data-start="2560">8K</strong> у 2.4 ГГц та до <strong data-end="2589" data-start="2583">4K</strong> по дроту (як заявлено виробником)</li>   <li data-end="2687" data-start="2628"><strong data-end="2644" data-start="2628">6 кроків DPI</strong> до <strong data-end="2658" data-start="2648">26 000</strong> — швидке перемикання у грі</li>   <li data-end="2754" data-start="2690"><strong data-end="2704" data-start="2690">BK3633 MCU</strong>, <strong data-end="2721" data-start="2706">TTC-енкодер</strong> скрола — точність і надійність</li>   <li data-end="2805" data-start="2757"><strong data-end="2774" data-start="2757">80 млн кліків</strong> — довговічні мікроперемикачі</li>   <li data-end="2865" data-start="2808">До <strong data-end="2822" data-start="2811">200 год</strong> автономної роботи, режим <strong data-end="2863" data-start="2848">Smart Sleep</strong></li>   <li data-end="2929" data-start="2868"><strong data-end="2891" data-start="2868">Ергономічний дизайн</strong>, широке застосування (SOLO/TEAM/офіс)</li>   <li data-end="3562" data-start="3512"><strong data-end="3527" data-start="3512">Сумісність:</strong> Windows / macOS / (частково) Linux</li>  </ul></description_ua>
+        <description_ru><p><strong>ATTACK SHARK X3PRO —</strong> суперлегкая (59 г) и быстрая трехрежимная мышь для тех, кто требует максимума от прицеливания. Топовый сенсор PixArt PAW3395 обеспечивает идеальное отслеживание без акселерации, а контроллер BK3633 позволяет достигать 8K опроса в режиме 2.4 ГГц и до 4K по проводу (по заявлению производителя).</p>    <p>6 профилей DPI до 26 000, ресурс свечей 80 млн нажатий, точный TTC-энкодер колеса и продуманная эргономика дают комфорт во время длительных сессий. Режим Smart Sleep экономит заряд — до 200 часов автономной работы без подзарядки. Полноценная поддержка фирменного ПО для настройки DPI, частоты опроса, макросов и подсветки.<br />  <strong>Основные характеристики:</strong></p>    <ul>   <li>59 г Superlight — минимальный вес для быстрых фликов</li>   <li>PixArt PAW3395 — флагманский сенсор без сглаживания и акселерации</li>   <li>Три режима подключения: USB-C проводной / 2.4 ГГц / Bluetooth</li>   <li>Опрос: до 8K в 2.4 ГГц и до 4K по проводу (как заявлено производителем)</li>   <li>6 шагов DPI до 26 000 – быстрое переключение в игре</li>   <li>BK3633 MCU, TTC-энкодер скрола — точность и надежность</li>   <li>80 млн кликов - долговечные микропереключатели</li>   <li>До 200 ч автономной работы, режим Smart Sleep</li>   <li>Эргономичный дизайн, широкое применение (SOLO/TEAM/офис)</li>   <li>Совместимость: Windows / macOS / (частично) Linux</li>  </ul></description_ru>
+        <price>2299</price>
+        <categoryId>1084</categoryId>
+        <vendor>Attack Shark</vendor>
+        <picture>https://techgleam.com.ua/content/images/17/24689733388113_%2B4c6482369d.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/27451138045437_%2B0a6e6da059.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/70072902473641_%2B1f9696d31a.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/17/96719483849460_%2Ba79c0c95aa.jpg</picture>
+        <param name="Гарантія">3 місяці</param>
+        <param name="Колір">Білий</param>
+        <param name="Підключення">Комбіноване</param>
+        <param name="Сумісність з ОС">Microsoft Windows</param>
+        <param name="Сумісність з ОС">Mac OS</param>
+        <param name="Сумісність з ОС">Linux</param>
+        <param name="Вага">59 г</param>
+        <param name="Кількість кнопок миші">6</param>
+        <param name="Тип датчика">Оптичний</param>
+        <param name="Інтерфейс підключення">Bluetooth</param>
+        <param name="Інтерфейс підключення">Радіоінтерфейс</param>
+        <param name="Інтерфейс підключення">USB</param>
+        <param name="Роздільна здатність сенсора">Понад 20000 dpi</param>
+        <param name="Стан">Новий</param>
+        <param name="Тип">Ігрові (геймерські)</param>
         <country>Китай</country>
       </offer>
       <offer id="767" available="false">
@@ -15151,6 +15113,44 @@
         <param name="Вид">Ігрові</param>
         <country>Китай</country>
       </offer>
+      <offer id="2172" available="false">
+        <availability_status>temporarily_unavailable</availability_status>
+        <name_ua>Ігрова механічна клавіатура AULA F75 / Eng+Ukr / Три режими підключення / Leobog Axis Reaper Switch / Pink</name_ua>
+        <name_ru>Игровая механическая клавиатура AULA F75 / Eng+Ukr / Три режима подключения / Leobog Axis Reaper Switch / Pink</name_ru>
+        <description_ua><p><strong>Механічна клавіатура AULA F75 </strong></p>    <p>AULA F75 — це універсальна клавіатура для роботи, навчання та ігор, що поєднує компактність, ергономіку та сучасні функції.</p>    <p><strong>Основні характеристики:</strong></p>    <ul>   <li>Тип: Механічна клавіатура, 75% форм-фактор </li>   <li>Розкладка: англійська / українська</li>   <li>Підключення: Bluetooth 5.0 / 2.4 ГГц / USB Type-C  </li>   <li>Сумісність: Windows, Mac, iOS, Android, PS, Xbox  </li>   <li>5-шарова система шумопоглинання для комфортного набору тексту  </li>   <li>Мультимедійне колесо для зручного керування гучністю та підсвіткою</li>   <li>Акумулятор: 4000 мА·год, забезпечує тривалий час автономної роботи.</li>  </ul>    <p><strong>RGB-підсвітка:</strong><br />  • 15 режимів  <br />  • 16.8 млн кольорів  <br />  • Музичний режим реагує на ритм відтворюваної музики</p>    <p><strong>Комплектація:</strong></p>    <ul>   <li>Клавіатура AULA F75  </li>   <li>Кабель USB Type-C  </li>   <li>USB-адаптер 2.4 ГГц  </li>   <li>Захисна накладка від пилу  </li>   <li>4 запасні перемикачі  </li>   <li>Пуллер  </li>   <li>Інструкція користувача</li>  </ul></description_ua>
+        <description_ru><p><strong>Механическая клавиатура AULA F75</strong></p>    <p>AULA F75 – это универсальная клавиатура для работы, обучения и игр, сочетающая компактность, эргономику и современные функции.</p>    <p><strong>Основные характеристики:</strong></p>    <ul>   <li>Тип: Механическая клавиатура, 75% форм-фактор</li>   <li>Раскладка: английская / русская</li>   <li>Подключение: Bluetooth 5.0/2.4 ГГц/USB Type-C</li>   <li>Совместимость: Windows, Mac, iOS, Android, PS, Xbox</li>   <li>5-слойная система шумопоглощения для комфортного набора текста</li>   <li>Мультимедийное колесо для удобного управления громкостью и подсветкой</li>   <li>Аккумулятор: 4000 мАч, обеспечивает длительное время автономной работы.</li>  </ul>    <p><strong>RGB-подсветка:</strong><br />  • 15 режимов<br />  • 16.8 млн цветов<br />  • Музыкальный режим реагирует на ритм воспроизводимой музыки.</p>    <p><strong>Комплектация:</strong></p>    <ul>   <li>Клавиатура AULA F75</li>   <li>Кабель USB Type-C</li>   <li>USB-адаптер 2.4 ГГц</li>   <li>Защитная накладка от пыли</li>   <li>4 запасные переключатели</li>   <li>Пуллер</li>   <li>Руководство пользователя</li>  </ul></description_ru>
+        <price>2799</price>
+        <old_price>3499</old_price>
+        <categoryId>1082</categoryId>
+        <vendor>Aula</vendor>
+        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-65280762478974_%2B11039271c0.png</picture>
+        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-68741739988109_%2B980a826c10.png</picture>
+        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-11346130086324_%2B7732cf919c.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-34090198558950_%2Bc2740a50d9.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-96119212646642_%2B031f544bdd.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/23/grova-mexanchna-klavatura-aula-f75-engukr-tri-rezhimi-pdkluchennja-leobog-axis-reaper-switch-pink-45986130834298_%2B4914cee1fa.jpg</picture>
+        <param name="Гарантія">3 місяці</param>
+        <param name="Колір">Рожевий</param>
+        <param name="Конструкція клавіш">Механічна</param>
+        <param name="Підключення">Комбіноване</param>
+        <param name="Інтерфейс підключення">Bluetooth</param>
+        <param name="Інтерфейс підключення">Радіоінтерфейс</param>
+        <param name="Інтерфейс підключення">USB</param>
+        <param name="Розкладка">Eng / Ukr</param>
+        <param name="Форм-фактор">Компактні</param>
+        <param name="Колір підсвічування">RGB</param>
+        <param name="Підсвічування клавіш">Є</param>
+        <param name="Матеріал корпусу">Пластик</param>
+        <param name="Живлення">Акумулятор</param>
+        <param name="Сумісність з ОС">Windows</param>
+        <param name="Сумісність з ОС">Mac OS</param>
+        <param name="Сумісність з ОС">Linux</param>
+        <param name="Стан">Новий</param>
+        <param name="Комплектація">Клавіатура</param>
+        <param name="Призначення">Для ПК</param>
+        <param name="Вид">Ігрові</param>
+        <country>Китай</country>
+      </offer>
       <offer id="2214" available="false">
         <availability_status>temporarily_unavailable</availability_status>
         <name_ua>Ігрова бездротова мишка ATK Blazing Sky X1 SE / Три режими підключення / Сенсор PixArt PAW3395 SE / 30000 DPI / Black</name_ua>
@@ -17024,41 +17024,6 @@
         <param name="Роздільна здатність сенсора">Понад 20000 dpi</param>
         <param name="Стан">Новий</param>
         <param name="Тип">Ігрові (геймерські)</param>
-        <country>Китай</country>
-      </offer>
-      <offer id="2128" available="true">
-        <availability_status>available</availability_status>
-        <name_ua>Бездротові ігрові навушники Attack Shark L30 Pro / Три режими підключення / 7.1 Surround Sound / Знімний мікрофон / Black Red</name_ua>
-        <name_ru>Беспроводные игровые наушники Attack Shark L30 Pro / Три режима подключения / 7.1 Surround Sound / Съемный микрофон / Black Red</name_ru>
-        <description_ua><p><strong>Бездротові ігрові навушники Attack Shark L30 Pro / Три режими підключення / 7.1 Surround Sound / Знімний мікрофон / Black</strong> — це сучасна ігрова гарнітура для тих, хто цінує якісний звук, універсальність підключення та комфорт під час довгих ігрових сесій. Модель поєднує стильний дизайн, хорошу ергономіку, потужні 50 мм драйвери та підтримку кількох режимів роботи.</p>    <p>Гарнітура підтримує <strong>три режими підключення</strong>: <strong>2.4GHz</strong>, <strong>Bluetooth</strong> та <strong>3.5mm AUX</strong>, завдяки чому її зручно використовувати з ПК, ноутбуками, консолями, смартфонами та іншими пристроями. Комплектний <strong>2.4G ресивер</strong> забезпечує швидке підключення Plug &amp; Play, а бездротовий радіус роботи становить до <strong>10 метрів</strong>.</p>    <p>Модель оснащена <strong>50 мм драйверами</strong>, які забезпечують насичений, деталізований звук і гарне позиціонування в іграх. Підтримка <strong>7.1 Surround Sound</strong> дозволяє краще орієнтуватися в просторі та чути більше деталей у грі, музиці чи фільмах. Додатковою перевагою є <strong>низька затримка 20 мс</strong>, що особливо важливо для динамічних ігор.</p>    <p>Для голосового спілкування гарнітура отримала <strong>знімний 360° AI Noise-Canceling мікрофон</strong>, який допомагає знизити зайві шуми та покращити чіткість голосу. Завдяки цьому <strong>Attack Shark L30 Pro</strong> добре підходить не лише для геймінгу, а й для голосового чату, стрімів та онлайн-спілкування.</p>    <p>Навушники мають <strong>алюмінієву раму</strong>, регульоване оголів’я та <strong>амбушури з premium protein leather</strong>, що забезпечують комфортну посадку навіть під час тривалого використання. Акумулятор ємністю <strong>1100 mAh</strong> дає змогу довго користуватися гарнітурою без частого заряджання, а підтримка <strong>software-controlled custom EQ</strong> дозволяє гнучко налаштовувати звук під власні вподобання.</p>    <p><strong>Характеристики:</strong></p>    <ul>   <li>Тип пристрою: ігрова гарнітура</li>   <li>Тип: бездротові навушники з мікрофоном</li>   <li>Модель: Attack Shark L30 Pro</li>   <li>Колір: Black</li>   <li>Тип підключення: комбіноване</li>   <li>Режими підключення: 2.4GHz / Bluetooth / 3.5mm AUX</li>   <li>Бездротовий радіус дії: до 10 м</li>   <li>Звук: 7.1 Surround Sound</li>   <li>Драйвери: 50 мм</li>   <li>Затримка: 20 мс</li>   <li>Мікрофон: знімний 360° AI Noise-Canceling</li>   <li>Оголів’я: регульоване</li>   <li>Матеріал амбушур: Premium Protein Leather Ear Cushions</li>   <li>Каркас: Aluminum Alloy Frame</li>   <li>Акумулятор: 1100 mAh</li>   <li>Опір динаміка: 32 Ohms</li>   <li>Опір мікрофона: 2.2K Ohms</li>   <li>Особливості: tri-mode підключення, 7.1 звук, низька затримка, знімний мікрофон, 2.4G ресивер, software-controlled custom EQ, smart power-saving protection</li>   <li>Призначення: геймінг, музика, фільми, голосове спілкування</li>   <li>Країна-виробник: Китай</li>  </ul></description_ua>
-        <description_ru><p><strong>Беспроводные игровые наушники Attack Shark L30 Pro / Три режима подключения / 7.1 Surround Sound / Съемный микрофон / Black</strong> — это современная игровая гарнитура для тех, кто ценит качественный звук, универсальность подключения и комфорт во время длительных игровых сессий. Модель сочетает стильный дизайн, хорошую эргономику, мощные 50 мм драйверы и поддержку нескольких режимов работы.</p>    <p>Гарнитура поддерживает <strong>три режима подключения</strong>: <strong>2.4GHz</strong>, <strong>Bluetooth</strong> и <strong>3.5mm AUX</strong>, благодаря чему её удобно использовать с ПК, ноутбуками, консолями, смартфонами и другими устройствами. Комплектный <strong>2.4G ресивер</strong> обеспечивает быстрое подключение Plug &amp; Play, а радиус беспроводной связи достигает <strong>10 метров</strong>.</p>    <p>Модель оснащена <strong>50 мм драйверами</strong>, которые обеспечивают насыщенный, детализированный звук и хорошее позиционирование в играх. Поддержка <strong>7.1 Surround Sound</strong> позволяет лучше ориентироваться в пространстве и слышать больше деталей в игре, музыке или фильмах. Дополнительным преимуществом является <strong>низкая задержка 20 мс</strong>, что особенно важно для динамичных игр.</p>    <p>Для голосового общения гарнитура получила <strong>съемный 360° AI Noise-Canceling микрофон</strong>, который помогает снизить лишние шумы и улучшить чёткость голоса. Благодаря этому <strong>Attack Shark L30 Pro</strong> отлично подходит не только для гейминга, но и для голосового чата, стримов и онлайн-общения.</p>    <p>Наушники имеют <strong>алюминиевую раму</strong>, регулируемое оголовье и <strong>амбушюры из premium protein leather</strong>, что обеспечивает комфортную посадку даже при длительном использовании. Аккумулятор ёмкостью <strong>1100 mAh</strong> позволяет долго пользоваться гарнитурой без частой зарядки, а поддержка <strong>software-controlled custom EQ</strong> даёт возможность гибко настраивать звук под свои предпочтения.</p>    <p><strong>Характеристики:</strong></p>    <ul>   <li>Тип устройства: игровая гарнитура</li>   <li>Тип: беспроводные наушники с микрофоном</li>   <li>Модель: Attack Shark L30 Pro</li>   <li>Цвет: Black</li>   <li>Тип подключения: комбинированное</li>   <li>Режимы подключения: 2.4GHz / Bluetooth / 3.5mm AUX</li>   <li>Радиус беспроводной связи: до 10 м</li>   <li>Звук: 7.1 Surround Sound</li>   <li>Драйверы: 50 мм</li>   <li>Задержка: 20 мс</li>   <li>Микрофон: съемный 360° AI Noise-Canceling</li>   <li>Оголовье: регулируемое</li>   <li>Материал амбушюр: Premium Protein Leather Ear Cushions</li>   <li>Каркас: Aluminum Alloy Frame</li>   <li>Аккумулятор: 1100 mAh</li>   <li>Сопротивление динамика: 32 Ohms</li>   <li>Сопротивление микрофона: 2.2K Ohms</li>   <li>Особенности: tri-mode подключение, 7.1 звук, низкая задержка, съемный микрофон, 2.4G ресивер, software-controlled custom EQ, smart power-saving protection</li>   <li>Назначение: гейминг, музыка, фильмы, голосовое общение</li>   <li>Страна-производитель: Китай</li>  </ul></description_ru>
-        <price>1999</price>
-        <categoryId>1086</categoryId>
-        <vendor>Attack Shark</vendor>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-93516959137036_%2B2dffce9a71.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-74438338416913_%2B999652c0d8.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-16833457932122_%2B58bd1c050e.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-58940651607127_%2B39e0c80e30.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-74284456902712_%2Bb905cd2a8b.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-37904312870171_%2B232636593a.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-25951139667638_%2Bf3e6301cc4.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-30832297358029_%2Be75f040eaf.jpg</picture>
-        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-60240893351037_%2Bd7c89a60c1.jpg</picture>
-        <param name="Гарантія">3 місяці</param>
-        <param name="Колір">Чорний</param>
-        <param name="Тип">Повнорозмірні</param>
-        <param name="Тип підключення">Комбінований</param>
-        <param name="Мікрофон">Зйомний</param>
-        <param name="Інтерфейс зарядного пристрою">USB Type-C</param>
-        <param name="Матеріал амбушюр">Екошкіра</param>
-        <param name="Діапазон частот навушників">20 - 20000 Гц</param>
-        <param name="Кріплення">Оголів&apos;я</param>
-        <param name="Довжина кабелю">1.5 м</param>
-        <param name="Час зарядки">2.5 години</param>
-        <param name="Час роботи">50 годин</param>
-        <param name="Вага">300 г</param>
-        <param name="Стан">Новий</param>
-        <param name="Призначення">Геймерські</param>
         <country>Китай</country>
       </offer>
       <offer id="2129" available="true">
@@ -21867,6 +21832,41 @@
         <picture>https://techgleam.com.ua/content/images/28/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-white-72845057899308_%2B66a8bf01bd.jpg</picture>
         <param name="Гарантія">3 місяці</param>
         <param name="Колір">Білий</param>
+        <param name="Тип">Повнорозмірні</param>
+        <param name="Тип підключення">Комбінований</param>
+        <param name="Мікрофон">Зйомний</param>
+        <param name="Інтерфейс зарядного пристрою">USB Type-C</param>
+        <param name="Матеріал амбушюр">Екошкіра</param>
+        <param name="Діапазон частот навушників">20 - 20000 Гц</param>
+        <param name="Кріплення">Оголів&apos;я</param>
+        <param name="Довжина кабелю">1.5 м</param>
+        <param name="Час зарядки">2.5 години</param>
+        <param name="Час роботи">50 годин</param>
+        <param name="Вага">300 г</param>
+        <param name="Стан">Новий</param>
+        <param name="Призначення">Геймерські</param>
+        <country>Китай</country>
+      </offer>
+      <offer id="2128" available="false">
+        <availability_status>temporarily_unavailable</availability_status>
+        <name_ua>Бездротові ігрові навушники Attack Shark L30 Pro / Три режими підключення / 7.1 Surround Sound / Знімний мікрофон / Black Red</name_ua>
+        <name_ru>Беспроводные игровые наушники Attack Shark L30 Pro / Три режима подключения / 7.1 Surround Sound / Съемный микрофон / Black Red</name_ru>
+        <description_ua><p><strong>Бездротові ігрові навушники Attack Shark L30 Pro / Три режими підключення / 7.1 Surround Sound / Знімний мікрофон / Black</strong> — це сучасна ігрова гарнітура для тих, хто цінує якісний звук, універсальність підключення та комфорт під час довгих ігрових сесій. Модель поєднує стильний дизайн, хорошу ергономіку, потужні 50 мм драйвери та підтримку кількох режимів роботи.</p>    <p>Гарнітура підтримує <strong>три режими підключення</strong>: <strong>2.4GHz</strong>, <strong>Bluetooth</strong> та <strong>3.5mm AUX</strong>, завдяки чому її зручно використовувати з ПК, ноутбуками, консолями, смартфонами та іншими пристроями. Комплектний <strong>2.4G ресивер</strong> забезпечує швидке підключення Plug &amp; Play, а бездротовий радіус роботи становить до <strong>10 метрів</strong>.</p>    <p>Модель оснащена <strong>50 мм драйверами</strong>, які забезпечують насичений, деталізований звук і гарне позиціонування в іграх. Підтримка <strong>7.1 Surround Sound</strong> дозволяє краще орієнтуватися в просторі та чути більше деталей у грі, музиці чи фільмах. Додатковою перевагою є <strong>низька затримка 20 мс</strong>, що особливо важливо для динамічних ігор.</p>    <p>Для голосового спілкування гарнітура отримала <strong>знімний 360° AI Noise-Canceling мікрофон</strong>, який допомагає знизити зайві шуми та покращити чіткість голосу. Завдяки цьому <strong>Attack Shark L30 Pro</strong> добре підходить не лише для геймінгу, а й для голосового чату, стрімів та онлайн-спілкування.</p>    <p>Навушники мають <strong>алюмінієву раму</strong>, регульоване оголів’я та <strong>амбушури з premium protein leather</strong>, що забезпечують комфортну посадку навіть під час тривалого використання. Акумулятор ємністю <strong>1100 mAh</strong> дає змогу довго користуватися гарнітурою без частого заряджання, а підтримка <strong>software-controlled custom EQ</strong> дозволяє гнучко налаштовувати звук під власні вподобання.</p>    <p><strong>Характеристики:</strong></p>    <ul>   <li>Тип пристрою: ігрова гарнітура</li>   <li>Тип: бездротові навушники з мікрофоном</li>   <li>Модель: Attack Shark L30 Pro</li>   <li>Колір: Black</li>   <li>Тип підключення: комбіноване</li>   <li>Режими підключення: 2.4GHz / Bluetooth / 3.5mm AUX</li>   <li>Бездротовий радіус дії: до 10 м</li>   <li>Звук: 7.1 Surround Sound</li>   <li>Драйвери: 50 мм</li>   <li>Затримка: 20 мс</li>   <li>Мікрофон: знімний 360° AI Noise-Canceling</li>   <li>Оголів’я: регульоване</li>   <li>Матеріал амбушур: Premium Protein Leather Ear Cushions</li>   <li>Каркас: Aluminum Alloy Frame</li>   <li>Акумулятор: 1100 mAh</li>   <li>Опір динаміка: 32 Ohms</li>   <li>Опір мікрофона: 2.2K Ohms</li>   <li>Особливості: tri-mode підключення, 7.1 звук, низька затримка, знімний мікрофон, 2.4G ресивер, software-controlled custom EQ, smart power-saving protection</li>   <li>Призначення: геймінг, музика, фільми, голосове спілкування</li>   <li>Країна-виробник: Китай</li>  </ul></description_ua>
+        <description_ru><p><strong>Беспроводные игровые наушники Attack Shark L30 Pro / Три режима подключения / 7.1 Surround Sound / Съемный микрофон / Black</strong> — это современная игровая гарнитура для тех, кто ценит качественный звук, универсальность подключения и комфорт во время длительных игровых сессий. Модель сочетает стильный дизайн, хорошую эргономику, мощные 50 мм драйверы и поддержку нескольких режимов работы.</p>    <p>Гарнитура поддерживает <strong>три режима подключения</strong>: <strong>2.4GHz</strong>, <strong>Bluetooth</strong> и <strong>3.5mm AUX</strong>, благодаря чему её удобно использовать с ПК, ноутбуками, консолями, смартфонами и другими устройствами. Комплектный <strong>2.4G ресивер</strong> обеспечивает быстрое подключение Plug &amp; Play, а радиус беспроводной связи достигает <strong>10 метров</strong>.</p>    <p>Модель оснащена <strong>50 мм драйверами</strong>, которые обеспечивают насыщенный, детализированный звук и хорошее позиционирование в играх. Поддержка <strong>7.1 Surround Sound</strong> позволяет лучше ориентироваться в пространстве и слышать больше деталей в игре, музыке или фильмах. Дополнительным преимуществом является <strong>низкая задержка 20 мс</strong>, что особенно важно для динамичных игр.</p>    <p>Для голосового общения гарнитура получила <strong>съемный 360° AI Noise-Canceling микрофон</strong>, который помогает снизить лишние шумы и улучшить чёткость голоса. Благодаря этому <strong>Attack Shark L30 Pro</strong> отлично подходит не только для гейминга, но и для голосового чата, стримов и онлайн-общения.</p>    <p>Наушники имеют <strong>алюминиевую раму</strong>, регулируемое оголовье и <strong>амбушюры из premium protein leather</strong>, что обеспечивает комфортную посадку даже при длительном использовании. Аккумулятор ёмкостью <strong>1100 mAh</strong> позволяет долго пользоваться гарнитурой без частой зарядки, а поддержка <strong>software-controlled custom EQ</strong> даёт возможность гибко настраивать звук под свои предпочтения.</p>    <p><strong>Характеристики:</strong></p>    <ul>   <li>Тип устройства: игровая гарнитура</li>   <li>Тип: беспроводные наушники с микрофоном</li>   <li>Модель: Attack Shark L30 Pro</li>   <li>Цвет: Black</li>   <li>Тип подключения: комбинированное</li>   <li>Режимы подключения: 2.4GHz / Bluetooth / 3.5mm AUX</li>   <li>Радиус беспроводной связи: до 10 м</li>   <li>Звук: 7.1 Surround Sound</li>   <li>Драйверы: 50 мм</li>   <li>Задержка: 20 мс</li>   <li>Микрофон: съемный 360° AI Noise-Canceling</li>   <li>Оголовье: регулируемое</li>   <li>Материал амбушюр: Premium Protein Leather Ear Cushions</li>   <li>Каркас: Aluminum Alloy Frame</li>   <li>Аккумулятор: 1100 mAh</li>   <li>Сопротивление динамика: 32 Ohms</li>   <li>Сопротивление микрофона: 2.2K Ohms</li>   <li>Особенности: tri-mode подключение, 7.1 звук, низкая задержка, съемный микрофон, 2.4G ресивер, software-controlled custom EQ, smart power-saving protection</li>   <li>Назначение: гейминг, музыка, фильмы, голосовое общение</li>   <li>Страна-производитель: Китай</li>  </ul></description_ru>
+        <price>1999</price>
+        <categoryId>1086</categoryId>
+        <vendor>Attack Shark</vendor>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-93516959137036_%2B2dffce9a71.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-74438338416913_%2B999652c0d8.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-16833457932122_%2B58bd1c050e.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-58940651607127_%2B39e0c80e30.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-74284456902712_%2Bb905cd2a8b.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-37904312870171_%2B232636593a.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-25951139667638_%2Bf3e6301cc4.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-30832297358029_%2Be75f040eaf.jpg</picture>
+        <picture>https://techgleam.com.ua/content/images/29/bezdrotov-grov-navushniki-attack-shark-l30-pro-tri-rezhimi-pdkluchennja-7.1-surround-sound-znmniy-mkrofon-black-red-60240893351037_%2Bd7c89a60c1.jpg</picture>
+        <param name="Гарантія">3 місяці</param>
+        <param name="Колір">Чорний</param>
         <param name="Тип">Повнорозмірні</param>
         <param name="Тип підключення">Комбінований</param>
         <param name="Мікрофон">Зйомний</param>
